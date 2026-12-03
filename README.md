@@ -1,25 +1,36 @@
-<div align="center">
-
 # NODO · IrisSystem
 
-**Aplicación web de IrisSystem**
-
-[🌐 Abrir NODO](https://nodo-irissystem.netlify.app/)
-
-</div>
-
----
-
-## Acerca del proyecto
-
-NODO es una aplicación web de IrisSystem. Puedes visitar la versión publicada desde cualquier navegador compatible:
-
-**[nodo-irissystem.netlify.app](https://nodo-irissystem.netlify.app/)**
+Aplicación integral **all-in-one**, desarrollada con Flutter, para organizar notas, tareas, eventos y metas desde un mismo espacio de trabajo.
 
 ## Demo
 
-➡️ [Probar NODO](https://nodo-irissystem.netlify.app/)
+🌐 [Probar NODO en la web](https://nodo-irissystem.netlify.app/)
 
----
+## Instalación y descargas
 
-*Desarrollado por IrisSystem.*
+- 🌐 [Versión web](https://nodo-irissystem.netlify.app/) — desplegada en Netlify.
+- 📱 Aplicación para Android distribuida en formato APK.
+
+## Tecnologías
+
+- Flutter
+- Supabase
+- Netlify
+
+## Plataformas
+
+- Web
+- Android
+
+## Funciones
+
+- 📝 Centralización de notas.
+- ✅ Gestión de tareas organizadas por estado.
+- 📅 Planificación de eventos.
+- 🎯 Seguimiento de metas.
+- 📥 Captura rápida de ideas y pendientes mediante Inbox.
+- 🗂️ Organización mediante espacios de trabajo personalizables.
+- 📊 Analíticas para consultar el progreso.
+- 🔎 Búsqueda global.
+- ☁️ Sincronización en la nube con Supabase.
+- 📱 Interfaz responsive para distintos tamaños de pantalla.
