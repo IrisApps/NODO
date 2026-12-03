@@ -1,21 +1,26 @@
 # NODO · IrisSystem
 
-Aplicación integral **all-in-one**, desarrollada con Flutter, para organizar notas, tareas, eventos y metas desde un mismo espacio de trabajo.
+**Organiza tu día en un solo lugar.** NODO es una aplicación integral para centralizar notas, tareas, eventos y metas, con espacios de trabajo personalizables y seguimiento del progreso.
+
+[![Flutter](https://img.shields.io/badge/Flutter-app-02569B?logo=flutter)](https://flutter.dev/)
+[![Supabase](https://img.shields.io/badge/Supabase-cloud%20sync-3ECF8E?logo=supabase)](https://supabase.com/)
+[![Web](https://img.shields.io/badge/Platform-Web-4285F4)](https://nodo-irissystem.netlify.app/)
+[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android)](#plataformas)
 
 ## Demo
 
-🌐 [Probar NODO en la web](https://nodo-irissystem.netlify.app/)
+🌐 [**Abrir NODO en la web**](https://nodo-irissystem.netlify.app/)
 
 ## Instalación y descargas
 
 - 🌐 [Versión web](https://nodo-irissystem.netlify.app/) — desplegada en Netlify.
-- 📱 Aplicación para Android distribuida en formato APK.
+- 📱 Versión para Android disponible como APK.
 
 ## Tecnologías
 
 - Flutter
-- Supabase
-- Netlify
+- Supabase para sincronización en la nube
+- Netlify para el despliegue web
 
 ## Plataformas
 
@@ -24,13 +29,17 @@ Aplicación integral **all-in-one**, desarrollada con Flutter, para organizar no
 
 ## Funciones
 
-- 📝 Centralización de notas.
-- ✅ Gestión de tareas organizadas por estado.
+- 📝 Notas centralizadas.
+- ✅ Tareas organizadas por estado.
 - 📅 Planificación de eventos.
-- 🎯 Seguimiento de metas.
-- 📥 Captura rápida de ideas y pendientes mediante Inbox.
-- 🗂️ Organización mediante espacios de trabajo personalizables.
-- 📊 Analíticas para consultar el progreso.
+- 🎯 Gestión y seguimiento de metas.
+- 📥 Inbox para capturar rápidamente ideas y pendientes.
+- 🗂️ Espacios de trabajo personalizables.
+- 📊 Analíticas de progreso.
 - 🔎 Búsqueda global.
-- ☁️ Sincronización en la nube con Supabase.
-- 📱 Interfaz responsive para distintos tamaños de pantalla.
+- ☁️ Sincronización en la nube mediante Supabase.
+- 📱 Interfaz responsive.
+
+## Acerca del proyecto
+
+NODO fue desarrollado desde cero con Flutter para reunir herramientas cotidianas de organización en una aplicación accesible desde la web y Android.
