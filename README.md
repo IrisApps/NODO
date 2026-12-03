@@ -14,7 +14,7 @@
 ## Instalación y descargas
 
 - 🌐 [Versión web](https://nodo-irissystem.netlify.app/) — desplegada en Netlify.
-- 📱 Versión para Android disponible como [APK](https://github.com/IrisApps/NODO/releases/download/app-debug.apk).
+- 📱 Versión para Android disponible como [APK](https://github.com/IrisApps/NODO/releases/download/NODO/app-debug.apk).
 
 ## Tecnologías
 
